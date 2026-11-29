@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://wiki.biligame.com/sky/活动日历",
-    "lastUpdated": "2026-11-28T06:44:46.940Z",
+    "lastUpdated": "2026-11-29T06:04:49.889Z",
     "counts": {
       "season": 1,
-      "activity": 3,
+      "activity": 2,
       "traveling_spirit": 1
     }
   },
@@ -17,15 +17,6 @@
       "end": "2026-01-13T04:00:00.000Z",
       "source": "wiki",
       "wikiUrl": "https://wiki.biligame.com/sky/%E7%8F%8D%E7%8F%A0%E5%AD%A3"
-    },
-    {
-      "id": "wiki-activity-[[网易云音乐联动第三期|]]-1114",
-      "type": "activity",
-      "title": "【活动】[[网易云音乐联动 第三期|]]",
-      "start": "2026-11-14T04:00:00.000Z",
-      "end": "2026-11-27T04:00:00.000Z",
-      "source": "wiki",
-      "wikiUrl": "https://wiki.biligame.com/sky/活动日历"
     },
     {
       "id": "wiki-activity-2026年时装节-1203",
