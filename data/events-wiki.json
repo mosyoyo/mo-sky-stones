@@ -1,10 +1,10 @@
 {
   "_meta": {
     "source": "https://wiki.biligame.com/sky/活动日历",
-    "lastUpdated": "2026-11-29T06:04:49.889Z",
+    "lastUpdated": "2026-11-30T06:45:58.205Z",
     "counts": {
       "season": 1,
-      "activity": 2,
+      "activity": 1,
       "traveling_spirit": 1
     }
   },
@@ -35,15 +35,6 @@
       "end": "2026-11-30T04:00:00.000Z",
       "source": "wiki",
       "wikiUrl": "https://wiki.biligame.com/sky/%E6%97%85%E8%A1%8C%E5%85%88%E7%A5%96%EF%BC%9A%E5%86%B7%E6%BC%A0%E6%9C%AF%E5%A3%AB"
-    },
-    {
-      "id": "wiki-group-1119-1202",
-      "type": "activity",
-      "title": "【活动】国际服集体复刻（沙漠绿洲的余痕、失落小镇的记忆、被遗弃之处的回响、被遗忘的天堂一隅）",
-      "start": "2026-11-19T04:00:00.000Z",
-      "end": "2026-12-02T04:00:00.000Z",
-      "source": "wiki",
-      "wikiUrl": "https://wiki.biligame.com/sky/活动日历"
     }
   ]
 }
