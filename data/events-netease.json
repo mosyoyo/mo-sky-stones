@@ -1,7 +1,7 @@
 [
   {
     "id": "maintenance-6b0cf4c19a24a1198d05e4ee-roo28m",
-    "enabled": true,
+    "enabled": false,
     "type": "maintenance",
     "title": "【维护】12月3日 维护",
     "start": "2026-12-02T17:00:00.000Z",
